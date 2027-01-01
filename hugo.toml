@@ -32,7 +32,7 @@ theme = 'PaperMod'
   # 社交图标
   [[params.socialIcons]]
     name = 'github'
-    url = 'https://github.com/antarctlin'
+    url = 'https://github.com/AntarcticaLin'
   [[params.socialIcons]]
     name = 'rss'
     url = 'https://antarct.qzz.io/index.xml'
