@@ -13,4 +13,4 @@ description = '关于我和这个博客'
 
 博客用 Hugo + GitHub Pages 搭建，纯静态、零成本，源码在 [GitHub](https://github.com/AntarcticaLin/antarct-blog)。
 
-想交流的话，可以在 GitHub 上找到我：[@antarctlin](https://github.com/antarctlin)。
+想交流的话，可以在 GitHub 上找到我：[@AntarcticaLin](https://github.com/AntarcticaLin)。
